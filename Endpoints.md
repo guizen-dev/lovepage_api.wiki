@@ -5,6 +5,14 @@ This page serves as documentation for the endpoints available in the API.
 ## User Endpoints
 
 ### Login
+**Login Structure**
+```json
+{
+    "user": "Name",
+    "passoword": "Sample_password"
+}
+```
+
 
 **Endpoint:** `localhost:8000/usuarios/login` (POST)
 
@@ -16,13 +24,24 @@ This page serves as documentation for the endpoints available in the API.
 
 **Description:** This endpoint retrieves a list of all registered users in the application.
 
-### Delete User
-
-**Endpoint:** `localhost:8000/usuarios/delete/<id>` (DELETE)
-
-**Description:** This endpoint allows the deletion of a specific user identified by the provided `<id>` parameter.
-
 ## Notes Endpoints
+
+**Notes structure**
+```json
+{
+    "title": "Sample Title",
+    "state": "0",
+    "user_id": 123
+}
+```
+
+**Chat structure**
+```json
+{
+    "user_id": 456,
+    "message": "Sample message content."
+}
+```
 
 ### List All Notes
 
@@ -55,6 +74,21 @@ This page serves as documentation for the endpoints available in the API.
 **Description:** This endpoint retrieves a list of all chat messages for a specific note identified by the `<id>` parameter. It also allows the deletion of all chat messages for that note.
 
 ## Features Endpoints
+
+**Feature Structure**
+```json
+{
+    "photo_file": file_archive,
+    "photo_url": "url.com/photo",
+    "name": "Sample name",
+    "desc": "Sample desc",
+    "type": "Sample type",
+    "rating": "Sample rating"
+}
+```
+
+* Note that photo_file and photo_url can be null
+* Type options: filme, lugar, mural
 
 ### List All Features
 
