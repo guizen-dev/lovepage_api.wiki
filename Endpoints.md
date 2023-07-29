@@ -83,8 +83,8 @@ This page serves as documentation for the endpoints available in the API.
     "photo_url": "url.com/photo",
     "name": "Sample name",
     "desc": "Sample desc",
-    "type": "Sample type",
-    "rating": "Sample rating"
+    "type": "filme",
+    "rating": "3"
 }
 ```
 
