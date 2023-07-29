@@ -108,3 +108,9 @@ This page serves as documentation for the endpoints available in the API.
 **Endpoint:** `localhost:8000/features/type/<type>` (GET)
 
 **Description:** This endpoint retrieves a list of features filtered by a specific type identified by the `<type>` parameter.
+
+### MovieDB feature
+
+**Endpoint:** `localhost:8000/moviedb/<movie_name>` (GET)
+
+To search for a movie in MovieDB API you can do this.
