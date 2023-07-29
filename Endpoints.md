@@ -109,7 +109,7 @@ This page serves as documentation for the endpoints available in the API.
 
 **Description:** This endpoint retrieves a list of features filtered by a specific type identified by the `<type>` parameter.
 
-### MovieDB feature
+# MovieDB feature
 
 **Endpoint:** `localhost:8000/moviedb/<movie_name>` (GET)
 
