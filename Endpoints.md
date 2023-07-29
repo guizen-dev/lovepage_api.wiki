@@ -39,6 +39,7 @@ This page serves as documentation for the endpoints available in the API.
 ```json
 {
     "user_id": 456,
+    "note_id": 123,
     "message": "Sample message content."
 }
 ```
