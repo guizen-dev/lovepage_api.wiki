@@ -114,3 +114,31 @@ This page serves as documentation for the endpoints available in the API.
 **Endpoint:** `localhost:8000/moviedb/<movie_name>` (GET)
 
 To search for a movie in MovieDB API you can do this.
+
+# Games API's feature
+
+### Search for a game
+
+**Endpoint:** `localhost:8000/gameapis/search/<search_term>/` (GET)
+
+**Description:** To search for a game in IGDB's API you can do this.
+
+### Get the game detail
+
+**Endpoint:** `localhost:8000/gameapis/detail/<game_id>/` (GET)
+
+**Description:** To get the game details  in IGDB's API you can do this request.
+
+### Get the popular games
+
+**Endpoint:** `localhost:8000/gameapis/popular` (GET)
+
+**Description:** To get the popular game on RAWG's API.
+
+# Google Custom Search Api
+
+### Search for a photo
+
+**Endpoint:** `localhost:8000/googlecustomsearch/search/<search_term>/` (GET)
+
+**Description:** To search for a photo using a word in Google's API you can do this.
