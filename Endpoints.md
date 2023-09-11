@@ -89,7 +89,7 @@ This page serves as documentation for the endpoints available in the API.
 ```
 
 * Note that photo_file and photo_url can be null
-* Type options: filme, lugar, mural
+* Type options: filme, lugar, mural, jogo
 
 ### List All Features
 
